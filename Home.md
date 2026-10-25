@@ -1,1 +1,1 @@
-Welcome to the cse110-project-team3 wiki!
+NOTE: See `docs/` folder in the repository. This will store documentation.
