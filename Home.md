@@ -1,1 +1,1 @@
-NOTE: See `docs/` folder in the repository. This will store documentation.
+NOTE: See `docs/` folder in the repository. That folder will store documentation. This wiki will NOT store documentation.
